@@ -1,0 +1,42 @@
+{
+  "name": "solana-mainnet-token-claim",
+  "version": "1.0.7",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint"
+  },
+  "dependencies": {
+    "@chakra-ui/react": "2.10.9",
+    "@emotion/react": "11.13.5",
+    "@emotion/styled": "11.13.5",
+    "@solana/spl-token": "0.4.8",
+    "@solana/web3.js": "1.91.8",
+    "framer-motion": "11.3.31",
+    "next": "14.2.35",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "20.14.15",
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "eslint": "8.57.1",
+    "eslint-config-next": "14.2.35",
+    "typescript": "5.5.4"
+  },
+  "engines": {
+    "node": "20.x"
+  },
+  "overrides": {
+    "@types/react": "18.3.3",
+    "@types/react-dom": "18.3.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1",
+    "rpc-websockets": "7.11.0",
+    "uuid": "9.0.1"
+  },
+  "description": "Solana mainnet SPL token claim app. Connected wallet pays gas; treasury authorizes token transfer."
+}
